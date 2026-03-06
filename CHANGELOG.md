@@ -2,6 +2,10 @@
 
 All notable changes to `voice_anim_kit` will be documented in this file.
 
+## 0.3.0
+
+- 📸 Added preview GIFs to README for visual demonstration of all visualizers.
+
 ## 0.2.0
 
 - ✨ **Added `AIGazeVisualizer`** — HAL-9000 inspired mutated eyeball with breathing effect, iris detail rays, and chromatic aberration glitch distortion at high amplitudes (>60%).

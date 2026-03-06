@@ -22,6 +22,20 @@ Whether you're building a voice assistant, a chat app with audio messages, or a 
 
 ---
 
+## 📸 Preview
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/BrotherPeng/voice_anim_kit/main/doc/screenshots/1.gif" width="30%" />
+  <img src="https://raw.githubusercontent.com/BrotherPeng/voice_anim_kit/main/doc/screenshots/2.gif" width="30%" />
+  <img src="https://raw.githubusercontent.com/BrotherPeng/voice_anim_kit/main/doc/screenshots/3.gif" width="30%" />
+</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/BrotherPeng/voice_anim_kit/main/doc/screenshots/4.gif" width="30%" />
+  <img src="https://raw.githubusercontent.com/BrotherPeng/voice_anim_kit/main/doc/screenshots/5.gif" width="30%" />
+</p>
+
+---
+
 ## 🚀 Getting Started
 
 Add `voice_anim_kit` to your `pubspec.yaml`:
