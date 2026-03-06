@@ -4,9 +4,9 @@ description: >
   for Flutter. 9 premium styles — Wave, Bar, Circle, Blob, Line, Particle,
   Ripple, AI Gaze, and Glow Bar — all driven by a simple amplitude value.
 version: 0.2.0
-homepage: https://github.com/liyun1107/voice_anim_kit
-repository: https://github.com/liyun1107/voice_anim_kit
-issue_tracker: https://github.com/liyun1107/voice_anim_kit/issues
+homepage: https://github.com/BrotherPeng/voice_anim_kit
+repository: https://github.com/BrotherPeng/voice_anim_kit
+issue_tracker: https://github.com/BrotherPeng/voice_anim_kit/issues
 topics:
   - animation
   - audio

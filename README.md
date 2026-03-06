@@ -302,4 +302,4 @@ Feel free to use this in personal and commercial projects.
 
 ## 🤝 Contributing
 
-Issues and PRs are welcome at [github.com/liyun1107/voice_anim_kit](https://github.com/liyun1107/voice_anim_kit).
+Issues and PRs are welcome at [github.com/BrotherPeng/voice_anim_kit](https://github.com/BrotherPeng/voice_anim_kit).
