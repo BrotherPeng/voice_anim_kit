@@ -1,12 +1,12 @@
 name: voice_anim_kit
 description: >
   A collection of beautiful, customizable recording & voice animation widgets
-  for Flutter. 7 premium styles — Wave, Bar, Circle, Blob, Line, Particle,
-  and the classic Ripple — all driven by a simple amplitude value.
-version: 0.1.0
-homepage: https://github.com/user/voice_anim_kit
-repository: https://github.com/user/voice_anim_kit
-issue_tracker: https://github.com/user/voice_anim_kit/issues
+  for Flutter. 9 premium styles — Wave, Bar, Circle, Blob, Line, Particle,
+  Ripple, AI Gaze, and Glow Bar — all driven by a simple amplitude value.
+version: 0.2.0
+homepage: https://github.com/liyun1107/voice_anim_kit
+repository: https://github.com/liyun1107/voice_anim_kit
+issue_tracker: https://github.com/liyun1107/voice_anim_kit/issues
 topics:
   - animation
   - audio
